@@ -70,5 +70,5 @@ npm run build
 
 ## Author
 
-- Developed by RCD completing an online React course.
+- Developed by Daniel Codreanu completing an online React course.
 - Portfolio: https://rcd-portfolio.netlify.app/
