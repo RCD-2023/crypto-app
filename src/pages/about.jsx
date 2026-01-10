@@ -11,12 +11,8 @@ const AboutPage = () => {
         or symbol, and sort them by price, market cap, or 24-hour change.
       </p>
       <p>
-        This project is built as part of a React tutorial to help you understand
-        hooks, components, state management, and integrating with external APIs.
-      </p>
-      <p>
-        🚀 Future features might include detailed coin views, favorites,
-        pagination, and much more!
+        This project is built folowing a React tutorial about hooks, components,
+        state management, and integrating with external APIs.
       </p>
     </div>
   );

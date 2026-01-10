@@ -1,12 +1,74 @@
-# React + Vite
+# Crpto Dash
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A cryptocurrency dashboard application built with React, where I practiced how to use "useEffect" hook to make HTTP requests and fetch data from CoinGecko API.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Live Demo
 
-## Expanding the ESLint configuration
+[Visit site here](https://crypto-app2-six.vercel.app/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Tech Stack
+
+- React (Vite)
+- HTML5
+- CSS3
+- Chart.js (react-chartjs-2)
+
+---
+
+## Features
+
+- Client side application
+- Data fetching from an external API (CoinGecko)
+- Dynamic rendering of cryptocurrency data
+- Data visualization using Chart.js
+- Clean and responsive UI
+- React hooks usage (`useEffect`)
+
+---
+
+## Getting Started (Local Setup)
+
+- To run this app you need an API key from the [CoinGecko](https://www.coingecko.com/)
+
+---
+
+### Prerequisites
+
+- Node.js (v18 or higher recommended)
+- npm or pnpm
+
+### Installation
+
+```bash
+npm install
+```
+
+### Development
+
+```bash
+npm run dev
+```
+
+### Build
+
+```bash
+npm run build
+```
+
+---
+
+## Notes
+
+1. This project was built following a Brad Traversy online course.
+2. The implementation was to reinforce understanding of React hooks, especially `useEffect`.
+
+---
+
+## Author
+
+- Developed by RCD completing an online React course.
+- Portfolio: https://rcd-portfolio.netlify.app/

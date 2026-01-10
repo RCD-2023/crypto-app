@@ -26,7 +26,7 @@ const App = () => {
         if (!res.ok) throw new Error('Failed to fetch data');
         const data = await res.json();
         setCoins(data);
-        console.log(data);
+        // console.log(data);
       } catch (error) {
         setError(error.message);
       } finally {
