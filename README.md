@@ -1,6 +1,6 @@
-# Crpto Dash
+# Crypto Dash
 
-A cryptocurrency dashboard application built with React, where I practiced how to use "useEffect" hook to make HTTP requests and fetch data from CoinGecko API.
+A cryptocurrency dashboard application built with React, where I practiced how to use `useEffect` hook to make HTTP requests and fetch data from CoinGecko API.
 
 ---
 
